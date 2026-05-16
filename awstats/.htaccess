@@ -1,0 +1,4 @@
+AuthName "pm.infinity-4tech.com statistics"
+AuthType Basic
+AuthUserFile /home/pm/.awstats-htpasswd
+require valid-user

@@ -1,0 +1,847 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202604 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.pm.infinity-4tech.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 30
+POS_GENERAL 2108                
+POS_TIME 2796                
+POS_VISITOR 22950               
+POS_DAY 26559               
+POS_DOMAIN 3568                
+POS_LOGIN 3937                
+POS_ROBOT 4092                
+POS_WORMS 4444                
+POS_EMAILSENDER 4575                
+POS_EMAILRECEIVER 4718                
+POS_SESSION 26727               
+POS_FILESIZE 29217               
+POS_SIDER 26933               
+POS_FILETYPES 4853                
+POS_DOWNLOADS 5038                
+POS_OS 5138                
+POS_BROWSER 5402                
+POS_SCREENSIZE 6143                
+POS_UNKNOWNREFERER 6217                
+POS_UNKNOWNREFERERBROWSER 6795                
+POS_ORIGIN 6992                
+POS_SEREFERRALS 7132                
+POS_PAGEREFS 7295                
+POS_SEARCHWORDS 7443                
+POS_KEYWORDS 7595                
+POS_MISC 2459                
+POS_ERRORS 7654                
+POS_CLUSTER 3793                
+POS_SIDER_404 8163                
+POS_SIDER_400 8081                
+POS_SIDER_403 7872                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260501010305 5317 1388921 12802386577076
+FirstTime 20260427194536
+LastTime 20260430230717
+LastUpdate 20260501020702 1119 0 1118 0 0
+TotalVisits 77                  
+TotalUnique 68                  
+MonthHostsKnown 35                  
+MonthHostsUnknown 34                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+TotalMisc 0 0 0
+FlashSupport 0 0 0
+DirectorSupport 0 0 0
+AddToFavourites 0 27 0
+PDFSupport 0 0 0
+RealPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+JavaEnabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 0 2 6849
+1 4 12 258664 8 21 128762
+2 0 0 0 0 0 0
+3 1 1 13672 3 5 15872
+4 1 1 13662 1 1 1574
+5 40 226 1578026 177 182 1214610
+6 101 128 2742667 9 26 111654
+7 29 308 1928138 7 26 121213
+8 1 1 13734 4 7 32031
+9 4 96 523185 0 3 13573
+10 25 119 900802 2 9 49330
+11 21 21 191585 6 8 56696
+12 8 100 517450 0 3 13595
+13 0 0 0 3 5 14359
+14 32 244 2312824 9 18 262653
+15 137 341 2568665 19 42 200329
+16 109 109 952587 5 98 543210
+17 63 71 805336 20 27 237549
+18 70 71 646839 26 34 60781
+19 146 239 2505697 205 207 283652
+20 97 97 943199 84 93 145144
+21 127 821 8057324 32 70 237894
+22 333 1055 9925188 53 173 1165230
+23 4 4 151498 172 182 1227394
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 10
+ip 940 2682 25015326
+eg 370 1154 9736988
+com 25 211 1707560
+org 7 7 265223
+uk 3 3 189341
+net 2 2 3846
+network 2 2 570
+jp 2 2 27468
+fr 1 1 13617
+eu 1 1 51341
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 6
+bot[\s_+:,\.\;\/\\-] 107 530380 20260430210442 12
+unknown 3 7302 20260428143134 3
+Go\-http\-client/ 3 115819 20260427212602 0
+checker 2 27272 20260428171253 0
+robot 2 271 20260430164544 2
+scrapy 1 13729 20260429161950 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+mp3 8 231281 0 0
+png 14 1637611 0 0
+css 100 469672 0 0
+Unknown 1310 18246641 0 0
+php 43 1258868 0 0
+js 2590 14859026 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/audio/universfield-new-notification.mp3 0 9 539462
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 13
+linuxubuntu 2 2
+win10 1430 728
+android12 1 1
+macosx15 12 8
+androidoreo 95 2
+Unknown 20 20
+macosx9 1 1
+android10 2331 548
+linux 17 13
+win8.1 3 3
+ios_iphone 56 25
+androidmarshmallow 12 1
+android 94 1
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 36
+edge74 1 1
+chrome146.0.0.0 234 3
+safari26.3 54 23
+chrome125.0.0.0 2 2
+chrome90.0.4430.72 1 1
+safari 2 2
+chrome147.0.0.0 3495 1249
+chrome142.0.0.0 2 2
+chrome90.0.4430.212 1 1
+chrome122.0.0.0 1 1
+edge18 95 2
+chrome147.0.7727.116 94 1
+chrome117.0.0.0 7 7
+chrome63.0.3239.111 1 1
+chrome106.0.0.0 1 1
+chrome58.0.3029.110 1 1
+msie11.0 2 2
+chrome117.0.5938.132 1 1
+chrome116.0.0.0 4 4
+firefox120.0 5 5
+chrome110.0.0.0 1 1
+netscape5.0 6 6
+chrome130.0.0.0 16 5
+mozilla 11 11
+chrome138.0.0.0 1 1
+Unknown 3 3
+chrome32.0.1664.3 1 1
+chrome131.0.0.0 17 5
+chrome78.0.3904.108 2 2
+firefox133.0 5 1
+chrome91.0.4472.114 1 1
+firefox134.0 2 2
+chrome120.0 1 1
+safari16.6 1 1
+opera107.0.0.0 1 1
+firefox121.0 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 7
+WhatsApp/2.23.20.0 20260427215526
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20260427203242
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20260429043636
+Mozilla/5.0_(compatible;_Let's_Encrypt_validation_server;__https://www.letsencrypt.org) 20260427200302
+okhttp/5.3.0 20260427204427
+Mozilla/5.0_(l9scan/2.0.4313e2730323e28333e21343;__https://leakix.net) 20260427194950
+req/v3_(https://github.com/imroc/req) 20260427222447
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 3
+okhttp/5.3.0 20260427204427
+WhatsApp/2.23.20.0 20260427215526
+req/v3_(https://github.com/imroc/req) 20260427222447
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 118 477
+From1 0 0
+From2 3 3
+From3 0 0
+From4 1232 3594
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 3 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 11
+302 132 275323
+301 3 4838
+419 6 44412
+500 6 477691
+421 1 3836
+206 1 2381
+405 2 2616
+303 23 28888
+404 710 4397808
+403 10 39130
+401 196 164577
+END_ERRORS
+
+# URL with 403 errors - Hits - Last URL referrer
+BEGIN_SIDER_403 4
+/server-status 2 -
+/ 3 -
+/project-study-files/5/viewer 2 https://pm.infinity-4tech.com/login
+/project-study-files/5/stream 3 -
+END_SIDER_403
+
+# URL with 400 errors - Hits - Last URL referrer
+BEGIN_SIDER_400 0
+END_SIDER_400
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 360
+/build/assets/Index-C6mI_VBy.js 1 https://pm.infinity-4tech.com/dashboard
+/s/4313e2730323e28333e21343/_/ 2 -
+/build/assets/ChangeRequestForm-BmlcfbaI.js 1 https://pm.infinity-4tech.com/dashboard
+/express/.env 2 -
+/cpanel/phpinfo.php 2 -
+/build/assets/Show-cQvROKMr.js 1 https://pm.infinity-4tech.com/dashboard
+/https%3A/www.virtualmin.com/support/ 2 -
+/robots.txt 1 -
+/.env.ci 2 -
+/.well-known/security.txt 5 -
+/storage/clients/logos/glpJRCSJLOSh2Bhh7S6vXSQ8A9DSB047007ri61B.jpg 13 https://pm.infinity-4tech.com/clients
+/build/assets/ClientForm-CL2dteCa.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Viewer-DO36sXRJ.js 1 https://pm.infinity-4tech.com/dashboard
+/_phpinfo.php 2 -
+/build/assets/Show-BC6U4LYV.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/ForgotPassword-s1lYy8fl.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/_plugin-vue_export-helper-DlAUqK2U.js.map 1 -
+/static/style/sys_files/index.js 1 -
+/database/.env 2 -
+/swagger/v1/swagger.json 2 -
+/login/cms/wp-includes/wlwmanifest.xml 2 -
+/.env.dev 2 -
+/build/assets/ProjectStageForm-BUlVY40d.js 1 https://pm.infinity-4tech.com/dashboard
+/backups/.env 2 -
+/nest/.env 2 -
+/api/graphql 2 -
+/build/assets/AppShell-BPSqqUYJ.js 2 -
+/data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB2ZXJzaW9uPSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MzMuMzMzIiBoZWlnaHQ9IjkzMy4zMzMiIHZpZXdCb3g9IjAgMCA3MDAuMDAwMDAwIDcwMC4wMDAwMDAiPjxwYXRoIGQ9Ik0yLjYgMTY5LjdjLS4zIDEtLjEgMy42LjQgNS44LjUgMi4yL 3 -
+/vendor/.env 2 -
+/pinfo.php 2 -
+/server-info.php 2 -
+/.env.swp 2 -
+/css/support_parent.css 1 -
+/xmlrpc.php 2 -
+/build/assets/Edit-BgZSN236.js 1 https://pm.infinity-4tech.com/dashboard
+/config.json 3 -
+/build/assets/Show-DwWk3fmr.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/app-Dy_Aj4p0.js 1 -
+/build/assets/Edit-DE42VIoE.js 1 https://pm.infinity-4tech.com/dashboard
+/api-docs/swagger.json 2 -
+/favicon.png 1 -
+/storage/projects/logos/JcXLN9tAIdBRTNa8vijym9gg2r2wmQHVuSuvSccv.png 12 https://pm.infinity-4tech.com/projects
+/build/assets/StatCard-C7XnS-LZ.js 1 https://pm.infinity-4tech.com/dashboard
+/assets/.env 2 -
+/build/assets/Show-Djsr5g0n.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/PaginationLinks-CIgPMZmS.js 1 https://pm.infinity-4tech.com/dashboard
+/public_html/.env 2 -
+/data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAACcUExURUxpcWK0KWGzKF2rJVOaIV6tJ1%2BvJ1OaIWW5KmK1KVypJWO2KWK1KVOaIWK0KGO2KVuoJGCwKFumJF6tJ1%2BvJ16tJ2KzKFijI2CxKGO2KWCxKFeiI2S5KlOaIWK0KV2sJWG 3 -
+/build/assets/Create-C3zv9ZMi.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/PrimaryButton-C3N3CJ9C.js 1 https://pm.infinity-4tech.com/dashboard
+/mandrill/.env 2 -
+/admin/phpinfo.php 2 -
+/build/assets/Edit-xTsYTha7.js 1 https://pm.infinity-4tech.com/dashboard
+/public/.env 2 -
+/build/assets/TextInput-CSI3uYoa.js.map 1 -
+/build/assets/Edit-D3frkR6y.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Login-CTSDNfT4.js.map 1 -
+/build/assets/Edit-LV-pvRXZ.js 1 https://pm.infinity-4tech.com/dashboard
+/nuxt/.env 2 -
+/.env.test 2 -
+/backup/.env 2 -
+/old_phpinfo.php 2 -
+/rest/.env 2 -
+/storage/projects/logos/SEg4E1FQPDZWpn3XX60f0NZHMJpidgamEX9jLRc0.png 10 https://pm.infinity-4tech.com/projects
+/phpinfo.php 2 -
+/login/test/wp-includes/wlwmanifest.xml 2 -
+/build/assets/PrimaryButton-C3N3CJ9C.js.map 1 -
+/v2/api-docs 2 -
+/.env.save 2 -
+/ses/.env 2 -
+/wp-login.php 2 -
+/_next/static/chunks/main.js 1 -
+/backend/.env 2 -
+/build/assets/ConfirmPassword-R9w-q3P6.js 1 https://pm.infinity-4tech.com/dashboard
+/html/.env 2 -
+/https%3A/www.virtualmin.com/download/ 2 -
+/src/.env 2 -
+/security.txt 3 -
+/build/assets/UpdatePasswordForm-CeBUXYrR.js 1 https://pm.infinity-4tech.com/dashboard
+/brevo/.env 2 -
+/email/.env 2 -
+/postmark/.env 2 -
+/swagger.json 2 -
+/releases/.env 2 -
+/api/v2/.env 2 -
+/build/assets/Create-d68Jx0hI.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Create-BNSKOH1b.js 1 https://pm.infinity-4tech.com/dashboard
+/_nuxt/app.js 1 -
+/graphql/.env 2 -
+/build/assets/Edit-DxBpjsgN.js 1 https://pm.infinity-4tech.com/dashboard
+/old/.env 2 -
+/build/assets/Welcome-zOaaP-r1.js 1 https://pm.infinity-4tech.com/dashboard
+/pi.php 2 -
+/webroot/index.php/_environment 2 -
+/shared/.env 2 -
+/login/2020/wp-includes/wlwmanifest.xml 1 -
+/server 2 -
+/v3/api-docs 2 -
+/build/assets/Create-DoQoxvgu.js 1 https://pm.infinity-4tech.com/dashboard
+/www/.env 2 -
+/actuator/env 3 -
+/internal/.env 2 -
+/dev/phpinfo.php 2 -
+/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application 2 -
+/bulk/.env 2 -
+/login.action 2 -
+/panel/.env 2 -
+/build/assets/DepartmentForm-jQ3BbtXv.js 1 https://pm.infinity-4tech.com/dashboard
+/.env.staging 2 -
+/tmp/.env 2 -
+/deploy/.env 2 -
+/https%3A/www.virtualmin.com/shop/ 2 -
+/.env.preprod 2 -
+/build/assets/Index-BQ9ORzHh.js 1 https://pm.infinity-4tech.com/dashboard
+/newsletter/.env 2 -
+/swagger-ui.html 2 -
+/.env.dist 2 -
+/cronlab/.env 2 -
+/trace.axd 2 -
+/about 2 -
+/static/style/protect/index.js 1 -
+/https%3A/www.virtualmin.com/contact/ 2 -
+/build/assets/Index-Dj2KvaR0.js 1 https://pm.infinity-4tech.com/dashboard
+/mailgun/.env 2 -
+/transactional/.env 2 -
+/build/assets/vendor-CGu2jg4S.js 2 -
+/resources/.env 2 -
+/login/news/wp-includes/wlwmanifest.xml 1 -
+/login/media/wp-includes/wlwmanifest.xml 1 -
+/build/assets/VerifyEmail-WZJeqb1H.js 1 https://pm.infinity-4tech.com/dashboard
+/_environment 2 -
+/login/web/wp-includes/wlwmanifest.xml 2 -
+/build/assets/QuotationForm-C1B9UsrX.js 1 https://pm.infinity-4tech.com/dashboard
+/sender/.env 2 -
+/core/.env 2 -
+/next/.env 2 -
+/config/.env 2 -
+/php.php 2 -
+/private/.env 2 -
+/build/assets/Edit-CkOcspoL.js 1 https://pm.infinity-4tech.com/dashboard
+/.env.example 2 -
+/assets/js/message.js 1 -
+/build/assets/CompanyAccountForm-oIg28abE.js 1 https://pm.infinity-4tech.com/dashboard
+/.env.backup 2 -
+/https%3A/forum.virtualmin.com/ 2 -
+/site/.env 2 -
+/build/assets/EmptyState-fVIb5pkf.js 1 -
+/build/assets/app-D86iZIJh.css 2 https://pm.infinity-4tech.com/dashboard
+/https%3A/fonts.googleapis.com/css2%3Ffamily%3DRoboto%2BMono%3Awght%40400%26family%3DRoboto%3Awght%40400%3B500%26display%3Dswap 3 -
+/smtp/phpinfo.php 2 -
+/build/assets/Create-D1Wkeixy.js 1 https://pm.infinity-4tech.com/dashboard
+/debug.php 2 -
+/erp/.env 2 -
+/build/assets/UpdateProfileInformationForm-J1oEXtT5.js 1 https://pm.infinity-4tech.com/dashboard
+/public/phpinfo.php 2 -
+/api/.env 2 -
+/shopify/.env 2 -
+/https%3A/41.38.207.14%3A10000 2 -
+/admin/.env 2 -
+/smtp/.env 2 -
+/login/wp-includes/ID3/license.txt 1 -
+/laravel/.env 2 -
+/symfony/.env 2 -
+/client/.env 2 -
+/.env.sample 2 -
+/node/.env 2 -
+/build/assets/ResetPassword-DJMuYvGC.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Login-CTSDNfT4.js 1 https://pm.infinity-4tech.com/dashboard
+/assets/js/qr_modal.js 1 -
+/.env.old 2 -
+/build/assets/FilterToolbar-qVuHcHG4.js 1 https://pm.infinity-4tech.com/dashboard
+/.git/config 8 -
+/api/v1/.env 2 -
+/build/assets/Create-DhLTSS7V.js 1 https://pm.infinity-4tech.com/dashboard
+/apps/.env 2 -
+/build/assets/Index-8N8f5K2-.js 1 https://pm.infinity-4tech.com/dashboard
+/v2/.env 2 -
+/bot-connect.js 1 -
+/.git/HEAD 1 -
+/storage/clients/logos/bFp5M74I7Bwh90AqipBguXwXlqqQnhZxquch1p5t.png 22 https://pm.infinity-4tech.com/clients
+/sendgrid/.env 2 -
+/build/assets/Index-Y5S3sxUj.js 1 https://pm.infinity-4tech.com/dashboard
+/data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAAAqMAAAKjAWTcX4kAAALKUExURUxpcVOaIVijI1mlJFOaIVOaIVeiI1OaIVOaIVOaIVOaIVOaIVehI2O2KWGyKFOaIWK1KVOaIVuoJFagI1ehI2K1KVagIl2rJVikI12rJVa 3 -
+/frontend/.env 2 -
+/.env.development 2 -
+/build/assets/Register-BaDsCMdJ.js 1 https://pm.infinity-4tech.com/dashboard
+/storage/clients/logos/1XCI23wPF9DvsyJUXFPNffjAY4x3UHwuI2RDtKVf.jpg 13 https://pm.infinity-4tech.com/clients
+/login/wp2/wp-includes/wlwmanifest.xml 1 -
+/shop/.env 2 -
+/_ignition/health-check 1 -
+/sitemaps/.env 2 -
+/https%3A/www.virtualmin.com/docs/ 2 -
+/build/assets/InvoiceForm-C1rKrDR3.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/ProjectAttachmentForm-BDODCJKV.js 1 https://pm.infinity-4tech.com/dashboard
+/login/2019/wp-includes/wlwmanifest.xml 2 -
+/psnlink/.env 2 -
+/wordpress/.env 2 -
+/wordpress 1 -
+/phpinfo 2 -
+/.env.bak 2 -
+/build/assets/StatusBadge-BmyDtPh7.js 2 -
+/build/assets/ProjectPaymentForm-CN9zqHSL.js 1 https://pm.infinity-4tech.com/dashboard
+/magento/.env 2 -
+/v2/_catalog 2 -
+/js/lkk_ch.js 1 -
+/build/assets/ProjectStudyFileForm-C_2sfmNc.js 1 https://pm.infinity-4tech.com/dashboard
+/graphql/api 2 -
+/temp/.env 2 -
+/htdocs/.env 2 -
+/graphql 2 -
+/wp/.env 2 -
+/api 2 -
+/build/assets/Show-CYS9Ocsp.js 1 https://pm.infinity-4tech.com/dashboard
+/uploads/.env 2 -
+/mailing/.env 2 -
+/build/assets/Edit-CSyr89_Q.js 1 https://pm.infinity-4tech.com/dashboard
+/.env.docker 2 -
+/prod/.env 2 -
+/.vscode/sftp.json 2 -
+/service/.env 2 -
+/login/blog/wp-includes/wlwmanifest.xml 2 -
+/.env~ 2 -
+/dashboard/.env 2 -
+/login/wp1/wp-includes/wlwmanifest.xml 2 -
+/p.php 2 -
+/build/assets/Create-Dy5QQ5ju.js 1 https://pm.infinity-4tech.com/dashboard
+/login/2018/wp-includes/wlwmanifest.xml 1 -
+/scripts/.env 2 -
+/login/2021/wp-includes/wlwmanifest.xml 1 -
+/build/assets/Index-CSzMKFaF.js 1 https://pm.infinity-4tech.com/dashboard
+/php-info.php 2 -
+/build/assets/charts-vendor-GTJgg3IJ.js 1 -
+/old/phpinfo.php 2 -
+/api/swagger.json 2 -
+/dev/.env 2 -
+/data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAE4UExURUxpcWO2KWK0KGO2KVafIl%2BvJ2S4KmS4KV6sJ1%2BuJ16tJ2O3KWO2KWS4KWS5Kl2rJWGzKFuoJGK1KWGzKF6tJ1mlJF%2BvJ2O3KWO2KV2qJV6tJ2CwJ2S5KmCyKF2rJVyqJ 3 -
+/.DS_Store 2 -
+/build/assets/Create-CUkco3m3.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Show-w_ERlF0b.js 1 https://pm.infinity-4tech.com/dashboard
+/https%3A/www.virtualmin.com/about/ 2 -
+/debug/default/view 2 -
+/storage/clients/logos/mwwmvwoU3DGAwm68CSdcQV8sgcUc9O4VSQE7qpIy.webp 13 https://pm.infinity-4tech.com/clients
+/login/website/wp-includes/wlwmanifest.xml 1 -
+/webjars/swagger-ui/index.html 2 -
+/build/assets/InputLabel-a84VwsGc.js.map 1 -
+/administrator/.env 2 -
+/storage/.env 2 -
+/tmp/phpinfo.php 2 -
+/build/assets/Index-aQRT6xa_.js 1 https://pm.infinity-4tech.com/dashboard
+/app.js 1 -
+/build/assets/app-Dy_Aj4p0.js.map 1 -
+/login/wp/wp-includes/wlwmanifest.xml 2 -
+/sitemap.xml 11 -
+/build/assets/ProjectForm-BJrrNtGU.js 1 https://pm.infinity-4tech.com/dashboard
+/mailjet/.env 2 -
+/.env.local 3 -
+/build/assets/InputLabel-a84VwsGc.js 1 https://pm.infinity-4tech.com/dashboard
+/info 2 -
+/notifications/.env 2 -
+/bundle.js 1 -
+/build/assets/Create-_EKeJddf.js 1 https://pm.infinity-4tech.com/dashboard
+/build/.env 2 -
+/assets/js/auth.js 1 -
+/.env.production 2 -
+/core/Database/.env 2 -
+/.env.live 2 -
+/build/assets/GuestLayout-Dn95olDJ.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Create-CUxED5ns.js 1 https://pm.infinity-4tech.com/dashboard
+/phpversion.php 2 -
+/build/assets/Edit-BKt98t7I.js 1 https://pm.infinity-4tech.com/dashboard
+/saas/.env 2 -
+/hosting/phpinfo.php 2 -
+/login/sito/wp-includes/wlwmanifest.xml 1 -
+/telescope/requests 2 -
+/.env.stage 2 -
+/dist/.env 2 -
+/data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAAAnkAAAJ5AayuTVUAAAKpUExURUxpcVOaIVahI2GyKGO2KVOaIVOaIVOaIWK1KVOaIVSbIWGzKFmlJFypJWCwJ12rJVagIlOaIWO2KVehI1OaIVagIlikI1yqJV%2BvJ1eiI 3 -
+/mail/.env 2 -
+/api/gql 2 -
+/build/assets/Edit-DBxRjznx.js 1 https://pm.infinity-4tech.com/dashboard
+/@vite/env 2 -
+/.env.uat 2 -
+/build/assets/Create-Bl15uRWp.js 1 https://pm.infinity-4tech.com/dashboard
+/i.php 2 -
+/mail/phpinfo.php 2 -
+/campaign/.env 2 -
+/swagger/swagger-ui.html 2 -
+/crm/.env 2 -
+/v1/.env 2 -
+/info.php 4 -
+/en/.env 2 -
+/build/assets/Edit-33ysPeKd.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/TextInput-CSI3uYoa.js 1 https://pm.infinity-4tech.com/dashboard
+/drupal/.env 2 -
+/https%3A/www.virtualmin.com/docs/server-components/website-default-page/ 2 -
+/login/site/wp-includes/wlwmanifest.xml 2 -
+/build/assets/Create-Dp7mww7f.js 1 https://pm.infinity-4tech.com/dashboard
+/notify/.env 2 -
+/portal/.env 2 -
+/build/assets/LineItemsEditor-DFnvswjj.js 1 https://pm.infinity-4tech.com/dashboard
+/project/.env 2 -
+/server-status.php 2 -
+/test.php 2 -
+/static/js/main.js 1 -
+/staging/.env 2 -
+/.env.prod 2 -
+/login/wp-includes/wlwmanifest.xml 1 -
+/mailer/.env 2 -
+/current/.env 2 -
+/build/assets/Create-CGrMdZj_.js 1 https://pm.infinity-4tech.com/dashboard
+/app/.env 2 -
+/.env.remote 2 -
+/storage/projects/logos/a82KSk67xtoB48NIA53UkQGaRkrErHFqewkzprUA.png 10 https://pm.infinity-4tech.com/projects
+/_profiler/phpinfo 2 -
+/build/assets/DeleteUserForm-DM-JBefP.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Show-Y_GnYQgR.js 1 https://pm.infinity-4tech.com/dashboard
+/lib/.env 2 -
+/live/.env 2 -
+/login/xmlrpc.php 2 -
+/build/assets/Index-Izh1w8Fz.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/ClaimForm-C9QfPZqG.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Dashboard-DVKS5TsQ.js 1 -
+/.env 6 -
+/build/assets/Index-DrUaBqxa.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Edit-BWicnFZj.js 1 https://pm.infinity-4tech.com/dashboard
+/exapi/.env 2 -
+/store/.env 2 -
+/build/assets/Show-B8bkZtQQ.js 1 https://pm.infinity-4tech.com/dashboard
+/cms/.env 2 -
+/gateway/.env 2 -
+/build/assets/vendor-CGu2jg4S.js.map 1 -
+/build/assets/GuestLayout-Dn95olDJ.js.map 1 -
+/js/twint_ch.js 1 -
+/build/assets/Create-bLhHoueZ.js 1 https://pm.infinity-4tech.com/dashboard
+/server/.env 2 -
+/login/shop/wp-includes/wlwmanifest.xml 2 -
+/web/.env 2 -
+/prestashop/.env 2 -
+/build/assets/PaymentReceiptForm-DYJsf1bl.js 1 https://pm.infinity-4tech.com/dashboard
+/build/assets/Edit-NvbJKUzn.js 1 https://pm.infinity-4tech.com/dashboard
+/core/app/.env 2 -
+/_ignition/execute-solution 1 -
+/swagger/index.html 2 -
+/login/wordpress/wp-includes/wlwmanifest.xml 2 -
+/build/assets/Edit-BNhxlTiq.js 1 https://pm.infinity-4tech.com/dashboard
+/lab/.env 2 -
+/microservice/.env 2 -
+/build/assets/Show-BBhFJjfl.js 1 https://pm.infinity-4tech.com/dashboard
+/console/ 2 -
+/webmail/phpinfo.php 2 -
+/build/assets/ContractForm-Jq1aNovY.js 1 https://pm.infinity-4tech.com/dashboard
+/sparkpost/.env 2 -
+/wp-json/gravitysmtp/v1/tests/mock-data 1 -
+/joomla/.env 2 -
+/tools/.env 2 -
+/build/assets/Edit-CTDq_qa0.js 1 https://pm.infinity-4tech.com/dashboard
+/release/.env 2 -
+/cron/.env 2 -
+/v3/.env 2 -
+/test/phpinfo.php 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 69
+41.38.207.14 407 991 7753729 20260430122232
+102.47.73.68 342 441 3667604 20260430230717
+host-102.62.87.201.etisalat.com.eg 275 763 7190043 20260428064418
+102.47.73.31 109 609 6188617 20260427220022
+host-102.57.68.208.etisalat.com.eg 71 181 1371896 20260429154952
+196.136.7.247 24 210 1890914 20260427220847
+host-102.59.44.101.etisalat.com.eg 21 114 665944 20260430074946
+188.54.159.224 18 38 1517073 20260428063513
+188.54.141.78 5 16 256004 20260428063059
+c1fe727412.scan.leakix.org 3 3 134666 20260427194948
+host-102.59.161.141.etisalat.com.eg 2 2 3355 20260430075925
+65.113.61.34.bc.googleusercontent.com 1 1 10726 20260427211511
+ec2-16-171-22-27.eu-north-1.compute.amazonaws.com 1 1 318 20260427194536
+ik1-124-68615.vs.sakura.ne.jp 2 2 27468 20260428143135
+google-proxy-66-249-93-101.google.com 1 1 17102 20260427220654
+chtlvv.rooseveraged.co.uk 3 3 189341 20260428072351
+b781e0bb13.scan.leakix.org 3 3 130237 20260427194950
+103.4.250.185 2 2 109960 20260427195049
+104.164.173.56 1 1 3562 20260427202835
+unn-143-244-47-83.datapacket.com 1 1 3586 20260427203324
+45.148.10.231 2 10 244437 20260428175524
+154.28.229.135 1 1 13729 20260429185029
+ec2-54-202-105-251.us-west-2.compute.amazonaws.com 2 188 1304417 20260427214532
+152.39.239.76 1 1 51145 20260427195137
+cerebro-sdc-prod-16.kaspersky-labs.com 1 1 13734 20260428053056
+45.148.10.62 2 10 227747 20260428010224
+23.27.145.104 1 1 17133 20260427221502
+135.136.19.219 1 1 54912 20260427195151
+unblemished.monitoring.internet-measurement.com 1 1 17065 20260428202319
+outbound2m.letsencrypt.org 1 1 320 20260427194536
+152.39.211.135 1 1 51145 20260427195121
+oneal.probe.onyphe.net 1 1 3585 20260427201809
+ns3246719.ip-91-134-35.eu 1 1 51341 20260427201351
+vds1419806.hosted-by-itldc.com 2 2 51626 20260427194937
+ec2-44-244-231-39.us-west-2.compute.amazonaws.com 2 2 21432 20260427212253
+104.172.132.66.censys-scanner.com 1 1 254 20260427203242
+ec2-54-204-166-177.compute-1.amazonaws.com 1 1 116 20260427204427
+156.200.3.7 1 46 410801 20260427220517
+103.4.251.83 1 1 3637 20260427202837
+149.57.180.43 1 1 13789 20260429010750
+104.164.126.59 2 2 7124 20260427202836
+102.193.139.34.bc.googleusercontent.com 1 1 13612 20260429171548
+41.91.244.68 1 94 652016 20260428054610
+ec2-13-212-255-64.ap-southeast-1.compute.amazonaws.com 1 1 318 20260427194536
+198.13.159.15 1 1 11160 20260427210459
+196.136.29.6 0 93 502547 
+lfbn-ren-1-699-105.w81-53.abo.wanadoo.fr 1 1 13617 20260427222447
+ec2-44-243-212-193.us-west-2.compute.amazonaws.com 1 1 318 20260427194536
+176.65.148.161.ptr.pfcloud.network 2 2 570 20260427200302
+103.4.250.66 2 2 27458 20260429185030
+103.4.250.55 2 2 109960 20260427195030
+23.27.145.66 1 1 17128 20260430010659
+ec2-13-59-214-104.us-east-2.compute.amazonaws.com 1 1 318 20260427194536
+8.89.188.35.bc.googleusercontent.com 2 2 118966 20260430152306
+104.252.191.242 1 1 54981 20260427200351
+123.195.132.66.censys-scanner.com 1 1 3562 20260427203020
+229.147.122.34.bc.googleusercontent.com 2 2 102756 20260427195056
+154.28.229.196 2 2 7274 20260427202848
+104.164.126.250 2 2 109962 20260427200402
+103.4.251.221 1 1 54980 20260427195047
+205.169.39.7 1 1 54905 20260427195034
+23.27.145.70 1 1 17133 20260428221118
+205.169.39.23 1 1 51378 20260427195009
+156.200.3.9 1 94 652105 20260428075315
+host-105.83.154.236.etisalat.com.eg 1 94 505750 20260430154135
+155.2.225.177 1 12 209277 20260427214501
+200.3.110.136.bc.googleusercontent.com 1 1 13672 20260428032036
+frances.probe.onyphe.net 1 1 261 20260427201733
+cheery.monitoring.internet-measurement.com 1 1 13662 20260429043636
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 4
+20260427 382 1701 17413813 46
+20260428 353 862 8259147 17
+20260429 421 748 6610980 7
+20260430 197 754 5266802 7
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+30s-2mn 5
+1h+ 5
+15mn-30mn 1
+2mn-5mn 2
+5mn-15mn 2
+0s-30s 58
+30mn-1h 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 70
+/notifications 987 7452959 5 16
+/login 70 1090355 31 28
+/ 43 1258868 28 27
+/dashboard 39 680683 6 1
+/claims 18 258317 1 0
+/projects/20 17 172637 0 0
+/projects 17 202955 0 0
+/invoices 16 240536 0 0
+/clients 13 173235 0 0
+/project-study-files/5/stream 9 4922023 0 0
+/projects/20/study-files/create 4 10858 0 0
+/invoices/37/edit 2 41848 0 0
+/quotations/28/edit 1 12951 0 0
+/invoices/43/edit 1 25523 0 0
+/contracts 2 21510 0 0
+/contracts/12 1 15978 0 0
+/invoices/37 2 19500 0 0
+/project-study-files/5/viewer 7 46938 1 0
+/notifications/b1acabe2-acc0-405e-a669-a35e1c15f01d/read 1 780 0 0
+/change-requests 4 45884 0 0
+/notifications/50036a9c-9ce1-4488-bbb0-63ebf3ac5938/read 1 779 0 0
+/invoices/17 1 4847 0 0
+/claims/32/edit 3 73430 0 0
+/notifications/13a40303-380f-4763-b650-590d189fe0dc/read 1 779 0 0
+/quotations/27 3 30068 0 0
+/claims/38 2 21697 0 0
+/claims/36/edit 5 122895 0 0
+/clients/1/edit 1 9321 0 0
+/projects/21 1 11189 0 0
+/quotations 5 66010 0 0
+/change-requests/7 2 23278 0 0
+/quotations/27/edit 1 12196 0 0
+/change-requests/create 1 12981 0 0
+/invoices/44 1 11293 0 0
+/contracts/14 1 12859 0 0
+/quotations/29 1 10855 0 0
+/quotations/28 2 20686 0 0
+/claims/32 1 10186 0 0
+/clients/14/edit 2 11970 0 0
+/claims/36 2 18694 0 0
+/claims/38/edit 1 27343 0 0
+/clients/create 1 7254 0 0
+/quotations/create 3 35668 0 0
+/contracts/create 7 192127 0 0
+/projects/23 1 12428 0 0
+/project-study-files/1/viewer 2 10969 0 0
+/profile 3 19224 0 0
+/notifications/c8dabe3f-4cf5-4978-8553-5b4f1293e711/read 1 784 0 0
+/notifications/398c54ca-f443-4378-adc8-50cefd2f1c15/read 1 780 0 0
+/claims/25/edit 1 24517 0 0
+/claims/37/edit 2 55505 0 0
+/invoices/41 1 8911 0 0
+/invoices/30 1 9758 0 0
+/change-requests/7/edit 1 13681 0 0
+/invoices/create 3 64812 0 0
+/invoices/30/edit 2 42270 0 0
+/invoices/32/edit 2 42304 0 0
+/claims/37 1 11628 0 0
+/invoices/32 2 21106 0 0
+/.well-known/acme-challenge/Qjnpmbrpcx_3xwAnHwOUh9T2XoZYa5yMBAh9eFE3FUk 5 1592 5 5
+/project-study-files/1/stream 3 1422266 0 0
+/claims/create 5 128753 0 0
+/change-requests/6 1 11753 0 0
+/projects/22/edit 2 20253 0 0
+/projects/create 3 28620 0 0
+/projects/22 2 22953 0 0
+/contracts/13 1 13999 0 0
+/invoices/45/edit 2 51664 0 0
+/claims/40 1 11393 0 0
+/invoices/45 1 10843 0 0
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 7
+2K-5K 1059
+100-500 336
+0-44 19
+1K-2K 882
+5K+ 2061
+44-100 12
+500-1K 947
+END_FILESIZE

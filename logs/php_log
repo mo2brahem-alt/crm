@@ -1,0 +1,20 @@
+[13-May-2026 12:00:49 Etc/UTC] PHP Warning:  require_once(/home/pm/public_html/bootstrap/app.php): Failed to open stream: No such file or directory in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:00:49 Etc/UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pm/public_html/bootstrap/app.php' (include_path='.:/usr/share/php') in /home/pm/public_html/public/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:00:49 Etc/UTC] PHP Warning:  require_once(/home/pm/public_html/public/../bootstrap/app.php): Failed to open stream: No such file or directory in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:00:49 Etc/UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pm/public_html/public/../bootstrap/app.php' (include_path='.:/usr/share/php') in /home/pm/public_html/public/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:01:49 Etc/UTC] PHP Warning:  require_once(/home/pm/public_html/public/../bootstrap/app.php): Failed to open stream: No such file or directory in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:01:49 Etc/UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pm/public_html/public/../bootstrap/app.php' (include_path='.:/usr/share/php') in /home/pm/public_html/public/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:01:49 Etc/UTC] PHP Warning:  require_once(/home/pm/public_html/public/../bootstrap/app.php): Failed to open stream: No such file or directory in /home/pm/public_html/public/index.php on line 18
+[13-May-2026 12:01:49 Etc/UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pm/public_html/public/../bootstrap/app.php' (include_path='.:/usr/share/php') in /home/pm/public_html/public/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/pm/public_html/public/index.php on line 18

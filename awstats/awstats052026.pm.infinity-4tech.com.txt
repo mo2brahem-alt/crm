@@ -1,0 +1,540 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202605 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.pm.infinity-4tech.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 30
+POS_GENERAL 2108                
+POS_TIME 2785                
+POS_VISITOR 11421               
+POS_DAY 14238               
+POS_DOMAIN 3619                
+POS_LOGIN 3914                
+POS_ROBOT 4069                
+POS_WORMS 4411                
+POS_EMAILSENDER 4542                
+POS_EMAILRECEIVER 4685                
+POS_SESSION 14670               
+POS_FILESIZE 16952               
+POS_SIDER 14876               
+POS_FILETYPES 4820                
+POS_DOWNLOADS 5022                
+POS_OS 5123                
+POS_BROWSER 5361                
+POS_SCREENSIZE 6023                
+POS_UNKNOWNREFERER 6097                
+POS_UNKNOWNREFERERBROWSER 6304                
+POS_ORIGIN 6420                
+POS_SEREFERRALS 6559                
+POS_PAGEREFS 6703                
+POS_SEARCHWORDS 6851                
+POS_KEYWORDS 7003                
+POS_MISC 2448                
+POS_ERRORS 7062                
+POS_CLUSTER 3770                
+POS_SIDER_403 11112               
+POS_SIDER_400 11030               
+POS_SIDER_404 7242                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260516013240 5793 1466079 12082683616155
+FirstTime 0
+LastTime 20260515205059
+LastUpdate 20260516020703 5793 5660 133 0 0
+TotalVisits 66                  
+TotalUnique 55                  
+MonthHostsKnown 24                  
+MonthHostsUnknown 31                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+FlashSupport 0 0 0
+JavascriptDisabled 0 0 0
+AddToFavourites 0 39 0
+WindowsMediaPlayerSupport 0 0 0
+JavaEnabled 0 0 0
+RealPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 65 65 784707 8 27 99295
+1 66 169 1376043 9 31 132284
+2 68 68 734213 8 23 68969
+3 62 62 637825 3 11 37459
+4 60 60 610585 24 41 240597
+5 61 61 623638 4 14 66126
+6 60 60 610561 0 8 27442
+7 39 147 1151027 38 54 173535
+8 2 14 228259 80 88 202526
+9 25 121 795001 65 75 99090
+10 131 722 5213988 24 65 297107
+11 396 1072 8330360 20 38 169142
+12 380 1187 10357663 34 45 200721
+13 340 872 6558675 29 72 248626
+14 366 918 7888907 25 34 72323
+15 312 900 7877690 18 52 185600
+16 218 218 1698073 3 18 72617
+17 201 394 4205834 7 19 126772
+18 144 314 2772481 8 29 122093
+19 170 170 1662707 3 110 572459
+20 185 392 3168312 20 41 225987
+21 82 231 1986362 11 130 658953
+22 62 62 638138 2 20 71653
+23 71 75 683620 8 16 57706
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 5
+ip 3534 8008 66210068
+com 28 330 3110035
+uk 2 2 126242
+net 1 13 210164
+eu 1 1 13657
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 6
+bot[\s_+:,\.\;\/\\-] 329 1105742 20260516013240 139
+robot 16 2161 20260515170058 16
+curl 9 149777 20260513121041 0
+ning 2 126018 20260511174454 0
+unknown 2 207 20260511202217 2
+checker 1 13650 20260503125138 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+jpg 11 1711170 0 0
+webp 1 10498 0 0
+css 153 901922 0 0
+Unknown 3566 33436714 0 0
+png 36 6821546 0 0
+js 4583 25863813 0 0
+mp3 4 616312 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/audio/universfield-new-notification.mp3 1 13 928098
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 12
+linux 47 14
+win7 1 1
+win8.1 2 2
+macosx 2 1
+android10 2582 352
+macosx15 32 8
+ios_ipad 12 2
+Unknown 8 8
+win10 5572 3167
+ios_iphone 30 7
+android12 1 1
+androidmarshmallow 78 3
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 31
+chrome131.0.0.0 6 2
+firefox149.0 1 0
+firefox120.0 3 3
+chrome148.0.0.0 2364 1183
+chrome134.0.0.0 1 1
+chrome78.0.3904.108 2 2
+chrome145.0.0.0 97 1
+chrome91.0.4472.164 1 1
+chrome119.0.0.0 1 1
+safari18.7 30 7
+chrome83.0.4103.61 1 1
+chrome110.0.0.0 2 2
+safari17.2 1 1
+chrome96.0.4664.110 53 1
+firefox133.0 4 0
+chrome124.0.0.0 1 1
+chrome142.0.0.0 8 8
+chrome138.0.7204.23 32 1
+chrome147.0.0.0 5598 2323
+firefox142.0 3 3
+safari 1 1
+chrome58.0.3029.110 1 1
+chrome91.0.4472.135 1 1
+safari18.0 12 2
+chrome79.0.3945.79 79 1
+mozilla 6 6
+chrome138.0.0.0 1 1
+msie11.0 2 2
+chrome135.0.0.0 27 4
+chrome130.0.0.0 26 3
+Unknown 2 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 2
+WhatsApp/2.23.20.0 20260513122906
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20260512154017
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+WhatsApp/2.23.20.0 20260513122906
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 95 714
+From1 0 0
+From2 0 0
+From3 0 0
+From4 3471 7653
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 8
+301 4 1977
+500 10 30854
+405 2 2626
+303 14 17679
+404 318 2287542
+409 1 861
+401 145 121957
+302 169 334183
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 98
+/static/style/sys_files/index.js 2 -
+/storage/clients/logos/mwwmvwoU3DGAwm68CSdcQV8sgcUc9O4VSQE7qpIy.webp 6 https://pm.infinity-4tech.com/clients
+/bot-connect.js 1 -
+/build/assets/app-DFosefW0.css.map 1 -
+/build/assets/app-Dgl4_IP4.js.map 1 -
+/public/codex-opcache-859e4c0a58f3.php 1 -
+/sitemap.xml 140 -
+/login/site/wp-includes/wlwmanifest.xml 1 -
+/login/wp2/wp-includes/wlwmanifest.xml 1 -
+/.npmrc 1 -
+/login/wp/wp-includes/wlwmanifest.xml 1 -
+/build/assets/_plugin-vue_export-helper-DlAUqK2U.js.map 2 -
+/app 2 http://pm.infinity-4tech.com/app/
+/login/wp1/wp-includes/wlwmanifest.xml 1 -
+/storage/projects/logos/JcXLN9tAIdBRTNa8vijym9gg2r2wmQHVuSuvSccv.png 9 https://pm.infinity-4tech.com/projects
+/build/assets/GuestLayout-TJuyF0up.css.map 2 -
+/build/assets/GuestLayout-CcL3gcHT.js.map 1 -
+/.git/logs/HEAD 1 -
+/login/2018/wp-includes/wlwmanifest.xml 1 -
+/.gitconfig 1 -
+/wp-includes/css/buttons.css 2 -
+/build/assets/Login-BYeL8q1b.js.map 1 -
+/js/lkk_ch.js 2 -
+/.git/index 1 -
+/login/xmlrpc.php 1 -
+/storage/projects/logos/SEg4E1FQPDZWpn3XX60f0NZHMJpidgamEX9jLRc0.png 5 https://pm.infinity-4tech.com/projects
+/security.txt 1 -
+/storage/projects/logos/a82KSk67xtoB48NIA53UkQGaRkrErHFqewkzprUA.png 5 https://pm.infinity-4tech.com/projects
+/env 1 -
+/build/assets/TextInput-CyJobYuz.js.map 1 -
+/login/wp-includes/wlwmanifest.xml 1 -
+/.github/workflows/main.yml 1 -
+/js/config.js 1 -
+/.env 6 -
+/build/assets/vendor-D9KLSAQj.js.map 1 -
+/login/blog/wp-includes/wlwmanifest.xml 1 -
+/login/test/wp-includes/wlwmanifest.xml 1 -
+/.git/config 20 -
+/login/shop/wp-includes/wlwmanifest.xml 1 -
+/public/=2c57714d62864b849a9934431dcac2b4 1 -
+/build/assets/InputLabel-W2YcLBHG.js.map 1 -
+/sendgrid/.env 1 -
+/build/assets/app-CQ4NhMBu.js.map 1 -
+/storage/clients/logos/glpJRCSJLOSh2Bhh7S6vXSQ8A9DSB047007ri61B.jpg 6 https://pm.infinity-4tech.com/clients
+/favicon.png 2 -
+/storage/clients/logos/bFp5M74I7Bwh90AqipBguXwXlqqQnhZxquch1p5t.png 9 https://pm.infinity-4tech.com/clients
+/js/twint_ch.js 2 -
+/.github/workflows/ci.yml 1 -
+/.env.local 1 -
+/=2c57714d62864b849a9934431dcac2b4 1 -
+/.config/gh/hosts.yml 1 -
+/storage/clients/logos/1XCI23wPF9DvsyJUXFPNffjAY4x3UHwuI2RDtKVf.jpg 6 https://pm.infinity-4tech.com/clients
+/bitbucket-pipelines.yml 1 -
+/wp-json/gravitysmtp/v1/tests/mock-data 1 -
+/css/support_parent.css 2 -
+/build/assets/TextInput-C4oqhdDI.js.map 1 -
+/.git/packed-refs 1 -
+/config.json 1 -
+/.aws/credentials 1 -
+/.composer/auth.json 1 -
+/assets/js/message.js 2 -
+/build/assets/GuestLayout-BY1KdmRA.js.map 1 -
+/static/style/protect/index.js 2 -
+/login/web/wp-includes/wlwmanifest.xml 1 -
+/backend/.env 1 -
+/.git-credentials 1 -
+/build/assets/PrimaryButton-D2eqqS09.js.map 1 -
+/.well-known/security.txt 2 -
+/assets/js/auth.js 2 -
+/build/assets/PrimaryButton-DfTml2bG.js.map 1 -
+/.git/logs/refs/heads/master 1 -
+/build/assets/InputLabel-DDJRNofS.js.map 1 -
+/.gitlab-ci.yml 1 -
+/.git/HEAD 4 -
+/.config/git/credentials 1 -
+/.env.production 1 -
+/api/.env 1 -
+/.git/logs/refs/heads/main 1 -
+/.env.development 1 -
+/login/wordpress/wp-includes/wlwmanifest.xml 1 -
+/assets/js/qr_modal.js 2 -
+/=c804da91fa2e4bf48fbfcebd617ca1b2 1 -
+/login/media/wp-includes/wlwmanifest.xml 1 -
+/.config/gh/config.yml 1 -
+/build/assets/Login-CFLNtwMF.js.map 1 -
+/0vcgn0xgwz9zX.notathing 1 -
+/_netrc 1 -
+/login/2019/wp-includes/wlwmanifest.xml 1 -
+/.github/workflows/deploy.yml 1 -
+/build/assets/app-Bm_cIuh0.css.map 1 -
+/build/assets/vendor-B26ihhUj.js.map 1 -
+/build/assets/InputError-tGVwD07d.js.map 1 -
+/login/website/wp-includes/wlwmanifest.xml 1 -
+/build/assets/Login-C8u-3dty.css.map 2 -
+/login/cms/wp-includes/wlwmanifest.xml 1 -
+/login/news/wp-includes/wlwmanifest.xml 1 -
+/login/sito/wp-includes/wlwmanifest.xml 1 -
+/.netrc 1 -
+END_SIDER_404
+
+# URL with 400 errors - Hits - Last URL referrer
+BEGIN_SIDER_400 0
+END_SIDER_400
+
+# URL with 403 errors - Hits - Last URL referrer
+BEGIN_SIDER_403 0
+END_SIDER_403
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 55
+41.38.207.14 2988 5528 47165637 20260513180049
+154.176.73.223 208 588 5763598 20260509175445
+102.209.115.210 91 369 1948445 20260509142629
+102.47.73.68 40 134 1099382 20260507121147
+156.38.57.138 37 131 925743 20260508140618
+156.38.55.51 37 134 792589 20260511110659
+196.136.16.183 31 135 1093327 20260509153413
+102.212.138.53 21 216 1155169 20260510012956
+102.209.113.117 20 118 937936 20260513155317
+102.69.105.127 12 204 1156228 20260512122904
+154.176.226.174 1 98 666589 20260515205059
+cache.google.com 3 244 1882912 20260511100904
+147.182.152.230 2 2 30807 20260506022758
+44.217.208.35.bc.googleusercontent.com 2 13 227184 20260504070522
+93.123.109.214 2 10 227730 20260502014851
+23.27.145.117 1 1 13784 20260507220910
+212.172.132.66.censys-scanner.com 1 1 17053 20260505022731
+196.136.22.157 1 1 13784 20260508131824
+155.2.225.177 1 12 209897 20260501210315
+147.154.45.199.censys-scanner.com 1 1 17339 20260512154017
+12.31.1.34.bc.googleusercontent.com 2 14 228259 20260513083309
+unn-143-244-47-83.datapacket.com 1 1 5563 20260508100920
+95.185.62.130 1 1 1673 20260513123232
+ec2-34-229-69-171.compute-1.amazonaws.com 1 1 14045 20260515200536
+45.153.34.235 1 1 59428 20260502101655
+107-172-35-195-host.colocrossing.com 3 5 33501 20260501202019
+ec2-54-152-28-140.compute-1.amazonaws.com 1 1 13729 20260505202050
+134.122.118.120 2 2 31346 20260510022400
+95.186.155.188 6 29 832774 20260513123144
+81.155.45.199.censys-scanner.com 1 1 13935 20260512153608
+205.169.39.206 2 80 654527 20260504180356
+91.242.125.133 1 6 42173 20260505210256
+ec2-3-214-234-248.compute-1.amazonaws.com 1 1 13612 20260506032230
+159.223.154.36 2 2 30807 20260502004431
+23.27.145.164 1 1 13784 20260504220841
+182.109.178.34.bc.googleusercontent.com 1 1 14015 20260512181425
+google-proxy-66-249-93-100.google.com 1 1 17097 20260508132317
+196.136.0.70 10 106 646020 20260511164037
+87.84.143.157.bbcs.as8758.net 1 13 210164 20260511202210
+ec2-44-220-41-222.compute-1.amazonaws.com 1 6 40421 20260505210255
+102.69.105.253 8 8 74843 20260511132829
+ec2-44-200-150-103.compute-1.amazonaws.com 1 32 380966 20260505212923
+ns3246719.ip-91-134-35.eu 1 1 13657 20260505033519
+74.195.132.66.censys-scanner.com 1 1 13650 20260505022743
+0.224.231.8.bc.googleusercontent.com 2 2 118966 20260505102720
+ip217-154-6-36.pbiaas.com 1 1 13070 20260504214316
+137.184.115.59 1 1 13074 20260507054815
+159.89.181.238 2 2 30807 20260503103528
+164.92.210.98 2 2 30807 20260508020030
+igutic.earnningipti.co.uk 2 2 126242 20260507004329
+69.195.132.66.censys-scanner.com 1 1 13650 20260505151117
+cerebro-sdc-prod-16.kaspersky-labs.com 1 1 14015 20260512232044
+147.182.227.253 1 1 17060 20260507005714
+156.38.63.49 1 98 530300 20260514214853
+87.155.45.199.censys-scanner.com 1 1 17053 20260505143022
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 15
+20260501 4 17 243398 2
+20260502 5 13 317965 3
+20260503 2 2 30807 1
+20260504 6 95 908565 4
+20260505 11 52 671318 10
+20260506 3 3 44419 2
+20260507 45 138 1346584 5
+20260508 231 654 5310428 8
+20260509 664 2132 19515159 7
+20260510 6 101 569086 2
+20260511 919 1387 12080012 7
+20260512 894 1678 14074008 7
+20260513 773 1885 14271986 5
+20260514 1 98 530300 1
+20260515 2 99 680634 2
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+15mn-30mn 3
+2mn-5mn 2
+30mn-1h 6
+5mn-15mn 1
+0s-30s 43
+1h+ 6
+30s-2mn 5
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 53
+/notifications 3144 27071481 4 22
+/login 88 1366498 55 41
+/dashboard 49 799221 4 0
+/claims 38 627143 0 0
+/change-requests 30 371687 2 2
+/projects 27 223190 0 0
+/invoices 23 376178 0 0
+/change-requests/11 18 225992 0 0
+/change-requests/10 15 182526 0 0
+/claims/12/edit 15 461250 0 0
+/notifications/e793637e-a0a6-4b03-9ff1-6d30e1df5d1b/read 1 777 0 0
+/notifications/7de97bb4-d13e-47e6-9eea-36c2111c0b7c/read 1 784 0 0
+/claims/12 3 35662 0 0
+/project-study-files/3/stream 2 346806 0 0
+/invoices/15/print 1 2991 0 0
+/clients/1/edit 2 20345 0 0
+/change-requests/13 8 101749 0 0
+/project-study-files/3/viewer 1 4223 0 0
+/clients 9 141699 0 0
+/contracts/12/print 1 2908 0 0
+/notifications/cf1ed58f-51db-412b-a412-2c9175c6d6c6/read 1 780 0 0
+/notifications/read-all 1 850 0 0
+/projects/21 13 202701 0 0
+/quotations 4 39818 0 0
+/invoices/15/edit 1 41088 0 0
+/change-requests/8 1 10922 0 0
+/profile 9 55310 0 0
+/notifications/c6bf75c2-fbd1-4e6f-9081-7853c547c129/read 1 777 0 0
+http://pm.infinity-4tech.com/login 1 13612 1 1
+/change-requests/12 7 88233 0 0
+/notifications/293fa274-cf57-4ac3-b49e-3bc9bb1023c8/read 1 778 0 0
+/company-accounts 3 46030 0 0
+/invoices/16 5 58922 0 0
+/notifications/3e01c18f-0786-40d3-b04f-bc543f800c30/read 1 779 0 0
+/change-requests/14 1 10806 0 0
+/clients/4/edit 1 9184 0 0
+/change-requests/9 3 31320 0 0
+/invoices/15 3 39378 0 0
+/projects/8 4 67410 0 0
+/quotations/27 1 6182 0 0
+/invoices/16/edit 4 125090 0 0
+/change-requests/13/edit 1 15564 0 0
+/notifications/8b81d296-5fb9-4f62-b616-dab429927027/read 1 827 0 0
+/notifications/46500cbb-cf4b-457d-90cc-32b8885d46ec/read 1 782 0 0
+/contracts 3 37298 0 0
+/notifications/9364f93f-2e49-4a0b-94f8-a49412fe645b/read 1 777 0 0
+/notifications/9818151d-07ac-4e93-adef-735de63d78cd/read 1 779 0 0
+/claims/13/edit 2 63346 0 0
+/projects/21/edit 1 10690 0 0
+/notifications/e7d276c5-0612-4c0d-a67d-d5bbf36ff8b0/read 1 780 0 0
+/change-requests/create 9 68846 0 0
+/notifications/e11f11c4-3142-4990-9823-b92ffff1f6a4/read 1 832 0 0
+/contracts/12 2 23113 0 0
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 7
+44-100 19
+0-44 23
+5K+ 3866
+100-500 573
+500-1K 1367
+2K-5K 1748
+1K-2K 1832
+END_FILESIZE
